@@ -1,0 +1,14 @@
+C:\Users\student\source\repos\HomeTask\HomeTask\bin\Debug\net8.0\HomeTask.exe
+C:\Users\student\source\repos\HomeTask\HomeTask\bin\Debug\net8.0\HomeTask.deps.json
+C:\Users\student\source\repos\HomeTask\HomeTask\bin\Debug\net8.0\HomeTask.runtimeconfig.json
+C:\Users\student\source\repos\HomeTask\HomeTask\bin\Debug\net8.0\HomeTask.dll
+C:\Users\student\source\repos\HomeTask\HomeTask\bin\Debug\net8.0\HomeTask.pdb
+C:\Users\student\source\repos\HomeTask\HomeTask\obj\Debug\net8.0\HomeTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\source\repos\HomeTask\HomeTask\obj\Debug\net8.0\HomeTask.AssemblyInfoInputs.cache
+C:\Users\student\source\repos\HomeTask\HomeTask\obj\Debug\net8.0\HomeTask.AssemblyInfo.cs
+C:\Users\student\source\repos\HomeTask\HomeTask\obj\Debug\net8.0\HomeTask.csproj.CoreCompileInputs.cache
+C:\Users\student\source\repos\HomeTask\HomeTask\obj\Debug\net8.0\HomeTask.dll
+C:\Users\student\source\repos\HomeTask\HomeTask\obj\Debug\net8.0\refint\HomeTask.dll
+C:\Users\student\source\repos\HomeTask\HomeTask\obj\Debug\net8.0\HomeTask.pdb
+C:\Users\student\source\repos\HomeTask\HomeTask\obj\Debug\net8.0\HomeTask.genruntimeconfig.cache
+C:\Users\student\source\repos\HomeTask\HomeTask\obj\Debug\net8.0\ref\HomeTask.dll
